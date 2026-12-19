@@ -1,0 +1,164 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #f8f5ff, #eee7ff);
+  color: #35265c;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  background: linear-gradient(120deg, #8e6bd1, #6841a5);
+  color: white;
+  padding: 25px 40px;
+  box-shadow: 0 4px 15px rgba(75, 45, 120, 0.2);
+}
+
+header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* Navigation */
+nav {
+  margin-top: 18px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 9px 14px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #f1eaff;
+}
+
+/* Main content */
+.container {
+  padding-top: 35px;
+  padding-bottom: 35px;
+}
+
+h2 {
+  color: #7045ad;
+  margin-bottom: 22px;
+  font-weight: 700;
+}
+
+/* Forms */
+.form-control,
+.form-select {
+  margin-bottom: 15px;
+  border: 1px solid #d8c8f2;
+  border-radius: 9px;
+  padding: 11px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #956bd3;
+  box-shadow: 0 0 0 0.2rem rgba(149, 107, 211, 0.15);
+}
+
+/* Buttons */
+button,
+.btn {
+  cursor: pointer;
+  border-radius: 9px !important;
+  font-weight: 600 !important;
+  transition: 0.3s ease;
+}
+
+.btn-success {
+  background: linear-gradient(120deg, #9b76dc, #7045ad) !important;
+  border: none !important;
+}
+
+.btn-success:hover {
+  background: linear-gradient(120deg, #8056c3, #59328f) !important;
+  transform: translateY(-2px);
+}
+
+.btn-danger {
+  background: #d45b82 !important;
+  border: none !important;
+}
+
+.btn-danger:hover {
+  background: #b83f68 !important;
+}
+
+/* Cards */
+.card {
+  border: none !important;
+  border-radius: 15px !important;
+  background: #ffffff;
+  box-shadow: 0 5px 20px rgba(95, 65, 145, 0.12);
+  padding: 20px;
+}
+
+/* Tables */
+.table {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table thead {
+  background: #eee5ff;
+  color: #6841a5;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header {
+    padding: 20px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+
+  nav {
+    gap: 10px !important;
+  }
+
+  nav a {
+    padding: 7px 9px;
+  }
+}
+
+/* Visible purple borders for cards */
+.card {
+  border: 2px solid #c5a8ed !important;
+  border-radius: 16px !important;
+  box-shadow: 0 5px 18px rgba(112, 69, 173, 0.15);
+}
+
+/* Home page feature boxes */
+.feature-card,
+.feature-box {
+  border: 2px solid #c5a8ed !important;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 5px 18px rgba(112, 69, 173, 0.15);
+  transition: 0.3s ease;
+}
+
+.feature-card:hover,
+.feature-box:hover {
+  border-color: #8056c3 !important;
+  transform: translateY(-5px);
+}
