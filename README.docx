@@ -1,0 +1,144 @@
+
+# Smart Waste Management System
+
+## Project Description
+
+The Smart Waste Management System is a web-based application developed using the MERN Stack. It helps users report garbage collection problems and track their report status. Admins can view all garbage reports and update their status.
+
+## Features
+
+### User Features
+- User Registration
+- User Login
+- Report Garbage
+- View My Reports
+- Track Report Status
+- Logout
+
+### Admin Features
+- Admin Login
+- View All Garbage Reports
+- Update Report Status
+- Delete Garbage Reports
+- Manage Garbage Reports
+
+## Technologies Used
+
+### Frontend
+- React.js
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
+
+### Backend
+- Node.js
+- Express.js
+
+### Database
+- MongoDB
+- Mongoose
+
+### Authentication
+- JSON Web Token (JWT)
+- bcrypt
+
+### API Testing
+- Postman
+
+## Project Folder Structure
+
+Smart-Waste-Management-System/
+- client/
+- server/
+- README.md
+
+## Installation and Setup
+
+### 1. Clone the Repository
+
+git clone YOUR_GITHUB_REPOSITORY_LINK
+
+### 2. Install Frontend Dependencies
+
+cd client
+npm install
+
+### 3. Install Backend Dependencies
+
+cd server
+npm install
+
+### 4. Environment Variables
+
+Create a .env file inside the server folder.
+
+PORT=
+MONGO_URI=
+JWT_SECRET=
+
+Do not upload the .env file to GitHub.
+
+### 5. Run the Backend
+
+npm run dev
+
+### 6. Run the Frontend
+
+Open another terminal and run:
+
+cd client
+npm run dev
+
+## API Endpoints
+
+### Authentication
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST | /api/auth/register | User Registration |
+| POST | /api/auth/login | User Login |
+
+### Reports
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST | /api/reports | Create Garbage Report |
+| GET | /api/reports/my | View My Reports |
+| DELETE | /api/reports/:id | Delete Garbage Report |
+
+### Admin
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | /api/admin/reports | View All Reports |
+| PUT | /api/admin/reports/:id | Update Report Status |
+
+## Test Login Credentials
+
+### User Login
+Email: YOUR_USER_EMAIL
+Password: YOUR_USER_PASSWORD
+
+### Admin Login
+Email: YOUR_ADMIN_EMAIL
+Password: YOUR_ADMIN_PASSWORD
+
+## Project Screenshots
+
+1. Login Page
+2. Report Garbage Page
+3. My Reports Page
+4. Admin Dashboard
+
+## Project Type
+
+Individual Project
+
+## Project Name
+
+Smart Waste Management System
+
+## Developed Using
+
+MERN Stack
